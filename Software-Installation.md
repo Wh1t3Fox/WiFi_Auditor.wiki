@@ -1,12 +1,6 @@
 #### Dependencies
 ```bash
-sudo pacman -S --noconfirm base-devel git go libpcap libnetfilter_queue libusb gpsd 
-```
-
-[yay](https://github.com/Jguer/yay)
-```bash
-git clone https://aur.archlinux.org/yay.git
-cd yay && makepkg -si
+sudo pacman -S --noconfirm git go libpcap libnetfilter_queue libusb gpsd 
 ```
 
 [archstrike](https://archstrike.org/)
